@@ -2,7 +2,7 @@
 A modern, **high-performance tag management system** for Minecraft servers. Built with a focus on aesthetics and performance, it offers a premium experience for both players and administrators.
 
 ## 🌐 Multi-Language Support
-AdvancedTags comes with built-in support for **28 different languages**, allowing your community to interact with the plugin in their native tongue:
+AdvancedTags comes with built-in support for **28 different languages**, allowing your community to interact with the plugin in their native language:
 
 **🇺🇸 English (en) | 🇹🇷 Turkish (tr) | 🇩🇪 German (de) | 🇪🇸 Spanish (es) | 🇷🇺 Russian (ru) | 🇨🇳 Chinese (zh) | 🇯🇵 Japanese (ja) | 🇦🇿 Azerbaijani (az) | 🇫🇷 French (fr) | 🇸🇦 Arabic (ar) | 🇳🇱 Dutch (nl) | 🇮🇩 Indonesian (id) | 🇦🇲 Armenian (hy) | 🇮🇹 Italian (it) | 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Gaelic (gd) | 🇸🇪 Swedish (sv) | 🇰🇬 Kyrgyz (ky) | 🇰🇷 Korean (ko) | 🇭🇺 Hungarian (hu) | 🇨🇿 Czech (cs) | 🇬🇷 Greek (el) | 🇮🇷 Persian (fa) | 🇵🇱 Polish (pl) | 🇷🇴 Romanian (ro) | 🇻🇳 Vietnamese (vi) | 🇵🇹 Portuguese (pt) | 🇹🇭 Thai (th) | 🇺🇦 Ukrainian (uk)**
 
@@ -31,7 +31,7 @@ The `config.yml` file allows you to customize every aspect of the plugin, from m
 
 ### 🌍 General Settings
 - **lang:** Set your preferred language (e.g., `en`, `tr`, `de`). The plugin automatically generates and updates all 28 language files in the `/lang` folder.
-- **cooldown:** Defines the wait time (in seconds) between tag changes to prevent spam. Administrators with `advancedtags.bypass.cooldown` are unaffected.
+- **cooldown:** Defines the wait time (in seconds) between tag changes to prevent spam. Players with `advancedtags.bypass.cooldown` are unaffected.
 - **update-checker:** Enables or disables automatic update notifications (`true` / `false`).
 
 ```yaml
@@ -46,7 +46,7 @@ settings:
 ### 📦 Menu Customization
 You have full control over the Tag Selection GUI:
 - **size:** Define the inventory size (must be a multiple of 9: `18, 27, 36, 45, 54`).
-- **title:** Supports full **MiniMessage** for beautiful gradients and HEX colors.
+- **title:** Full **MiniMessage** support for beautiful gradients and HEX colors.
 - **fill_material:** Custom item to fill empty slots in the bottom navigation bar.
 - **Buttons:** Fully customizable materials, display names, and lores for "Next Page", "Previous Page", and "Reset Tag" buttons.
 
@@ -141,7 +141,7 @@ Make sure that **PlaceholderAPI** is installed to use the **AdvancedTags** place
 - `%advancedtags_tag%` - Returns the player's active tag (with colors).
 
 ## ⚖️ License
-Licensed under CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International).
-Commercial use and resale are strictly prohibited.
+Licensed under **GNU GPL-3.0-only** (GNU General Public License v3.0).
+You are free to use, modify, and include **AdvancedTags** in your commercial server setups or plugin packs, provided that you keep the source code open under the same license and do not resell the plugin as a standalone product.
 
 [![Discord](https://cdn.modrinth.com/data/cached_images/4de86371cc7bcf3818924b198f31baacc304700f.png)](https://discord.com/users/868430294993219604)
